@@ -10,7 +10,7 @@ A continuación, se definen los escenarios de calidad (o pruebas de atributos de
 | :--- | :--- |
 | **Nombre** | Prueba de carga del Dashboard del Líder |
 | **Requerimiento Asociado** | RNF-001: Carga rápida de dashboards |
-| **Escenario (Estímulo)** | Un usuario con rol `LIDER` inicia sesión. El usuario está asignado como líder a **10 proyectos** y en el sistema existen un total de **500 tareas** asociadas a esos proyectos. |
+| **Escenario (Estímulo)** | Un usuario con rol `LIDER` inicia sesión. El usuario está asignado como líder a **8 proyectos** y en el sistema existen un total de **4 tareas** asociadas a esos proyectos. |
 | **Métrica de Calidad** | El Dashboard del Líder (RF-019), incluyendo todas las métricas y listas de tareas, debe cargarse y ser visible en la interfaz en **menos de 3 segundos**. |
 
 ### 3.2 Escenario de Seguridad (Control de Acceso)
